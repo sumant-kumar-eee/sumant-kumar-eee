@@ -21,13 +21,13 @@ Python solar plant monitoring dashboard and generation simulator inspired by my 
 My B.Tech project (awarded Grade A), now open source. An Arduino-based system that detects a fault in an underground cable and displays the approximate fault distance using resistance-based measurement. Includes full documentation, circuit explanation, and the Arduino sketch. MIT licensed.
 
 ### [Electrical Maintenance Toolkit](https://github.com/sumant-kumar-eee/electrical-maintenance-toolkit)
-Practical Python calculators for electrical engineers: power factor correction, cable sizing basics, transformer load calculation, 3-phase motor full load current, and diesel generator (DG) sizing. MIT licensed.
+Practical Python calculators for electrical engineers: power factor correction, cable sizing basics, transformer load calculation, 3-phase motor full load current, diesel generator (DG) sizing, and earthing resistance calculation. MIT licensed.
 
 ## Skills & Interests
 
 - Power systems and electrical distribution
 - Solar PV plant operations and monitoring
-- Electrical maintenance, safety, and troubleshooting
+- Electrical maintenance, safety, earthing, and troubleshooting
 - Arduino / embedded systems
 - Python for engineering calculations and automation
 - Facility operations and backup power (DG systems)
