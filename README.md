@@ -35,6 +35,9 @@ My B.Tech project (Grade A), open source: detects underground cable faults and d
 ### [Electrical Maintenance Toolkit](https://github.com/sumant-kumar-eee/electrical-maintenance-toolkit)
 Python calculators: power factor correction, cable sizing, transformer load, motor current, DG sizing, and earthing resistance. MIT licensed.
 
+### [Lux / Lighting Calculator](https://github.com/sumant-kumar-eee/lux-lighting-calculator)
+Lighting design by the lumen method: luminaires required, achieved lux level, and lighting power for offices, facilities, and industrial areas. MIT licensed.
+
 ## Skills & Interests
 
 - Power systems, substations, and protection relays
@@ -42,7 +45,7 @@ Python calculators: power factor correction, cable sizing, transformer load, mot
 - Electrical maintenance, safety, earthing, and troubleshooting
 - Arduino / embedded systems
 - Python for engineering calculations and automation
-- Facility operations and backup power (DG systems)
+- Facility operations, lighting, and backup power (DG systems)
 
 ## Connect With Me
 
